@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up</title>
+    <style>
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #f0f4f8, #d0f0f8);
+    color: #222;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.signup-container {
+    background: #ffffff;
+    padding: 2rem 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    width: 380px;
+    animation: popIn 0.8s ease-in-out;
+    text-align: center;
+}
+
+.signup-container h2 {
+    color: #0077b6;
+    margin-bottom: 1.2rem;
+    font-size: 2rem;
+}
+
+.signup-container label {
+    display: block;
+    text-align: left;
+    margin: 1rem 0 0.3rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.signup-container input[type="text"],
+.signup-container input[type="email"],
+.signup-container input[type="password"] {
+    width: 100%;
+    padding: 0.6rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1.5px solid #90e0ef;
+    margin-bottom: 0.5rem;
+    transition: border-color 0.3s;
+}
+
+.signup-container input:focus {
+    border-color: #0077b6;
+    outline: none;
+}
+
+button,
+.adopt-btn {
+    background: linear-gradient(90deg, #00b4d8, #0077b6);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.3s ease, transform 0.2s ease;
+    margin-top: 1rem;
+    width: 100%;
+}
+
+button:hover,
+.adopt-btn:hover {
+    background: linear-gradient(90deg, #0077b6, #023e8a);
+    transform: scale(1.05);
+}
+
+p {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+p a.adopt-btn {
+    display: inline-block;
+    margin-top: 0.5rem;
+    width: auto;
+}
+
+@media (max-width: 600px) {
+    .signup-container {
+        width: 90vw;
+        padding: 1.2rem;
+    }
+
+    .signup-container h2 {
+        font-size: 1.5rem;
+    }
+
+    button, .adopt-btn {
+        font-size: 1rem;
+    }
+}
+
+@keyframes popIn {
+    0% { opacity: 0; transform: scale(0.9); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+
+
+    </style>
+</head>
+<body>
+    <body>
+  <div class="signup-container">
+    <h2>Sign Up</h2>
+
+    <!-- ✅ Updated form tag -->
+    <form action="index.html" method="post">
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required>
+
+      <button type="submit" class="adopt-btn">Sign Up</button>
+
+      <p>Already have an account? <a href="login.html" class="adopt-btn">Create Account</a></p>
+      <p>Or</p>
+      <a href="index.html" class="adopt-btn">Back to Home</a>
+    </form>
+  </div>
+</body>
+</html>
+    
