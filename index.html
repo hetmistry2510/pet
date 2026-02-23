@@ -2,78 +2,159 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Pet Paradise</title>
+    <title>Pet Paradise | Discover Dog Breeds</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-
+    <meta name="description" content="Explore and learn about various dog breeds at Pet Paradise. Find your perfect companion today.">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <h1>🐾  ABOUT DOGS  🐾</h1>
-        <a href="sign.html" class="adopt">Sign Up</a>
-  
-          
+        <div class="header-content">
+            <h1>🐾 Pet Paradise</h1>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-primary">Sign In</a>
+                <a href="sign.html" class="btn btn-accent">Join Now</a>
+            </div>
+        </div>
     </header>
-    <div class="pet-card">
-        <img class="pet-img" src="https://dogtime.com/wp-content/uploads/sites/12/2024/10/GettyImages-1453381878-e1729886817778.jpg?w=1024" alt="Cute Dog">
-        <div class="pet-name">Affenpinscher</div>
-        <div class="pet-desc">
-            Affenpinschers are lively and affectionate small dogs with a distinctive monkey-like face, a bold, curious nature and a playful spirit. Known for their courage and loyalty, they thrive as companion animals and can be quite protective, often acting as little watchdogs. Generally friendly and social, Affens can be wary of strangers and may take time to warm up to new people.
+
+    <main class="container">
+        <section class="intro" style="text-align: center; margin-bottom: 4rem;">
+            <h2 style="font-size: 3rem; margin-bottom: 1rem; color: #1e293b;">About Dogs</h2>
+            <p style="font-size: 1.25rem; color: #64748b; max-width: 600px; margin: 0 auto;">Discover the amazing world of dog breeds, their unique personalities, and find the perfect furry friend for your lifestyle.</p>
+        </section>
+
+        <div class="pet-grid">
+            <!-- Affenpinscher -->
+            <div class="pet-card">
+                <div class="pet-card-header">
+                    <div class="pet-img-container">
+                        <img class="pet-img" src="https://dogtime.com/wp-content/uploads/sites/12/2024/10/GettyImages-1453381878-e1729886817778.jpg?w=1024" alt="Affenpinscher">
+                    </div>
+                </div>
+                <div class="pet-card-body">
+                    <h3 class="pet-name">Affenpinscher</h3>
+                    <p class="pet-desc">Lively and affectionate small dogs with a distinctive monkey-like face, a bold, curious nature and a playful spirit. Known for their courage and loyalty, they thrive as companion animals.</p>
+                </div>
+                <div class="pet-card-footer">
+                    <a href="https://bowwowinsurance.com.au/dogs/dog-breeds/affenpinscher/" class="btn btn-accent" style="width: 100%;">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Afghan Hound -->
+            <div class="pet-card">
+                <div class="pet-card-header">
+                    <div class="pet-img-container">
+                        <img class="pet-img" src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Afghan_dog_-_cropped.jpg" alt="Afghan Hound">
+                    </div>
+                </div>
+                <div class="pet-card-body">
+                    <h3 class="pet-name">Afghan Hound</h3>
+                    <p class="pet-desc">Impressively beautiful, affectionate family dogs. Speedy and with an excellent sense of sight, they have a keen instinct to chase small animals. Known for their thick, silky, flowing coat.</p>
+                </div>
+                <div class="pet-card-footer">
+                    <a href="https://bowwowinsurance.com.au/dogs/dog-breeds/afghan-hound/" class="btn btn-accent" style="width: 100%;">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Alaskan Husky -->
+            <div class="pet-card">
+                <div class="pet-card-header">
+                    <div class="pet-img-container">
+                        <img class="pet-img" src="https://breed-assets.wisdompanel.com/dog/alaskan-husky/Alaskan_Husky1.jpg" alt="Alaskan Husky">
+                    </div>
+                </div>
+                <div class="pet-card-body">
+                    <h3 class="pet-name">Alaskan Husky</h3>
+                    <p class="pet-desc">A loyal companion with an affectionate, friendly and calm nature. Playful and high-energy, he is a great companion for an active, outdoorsy family who love adventure.</p>
+                </div>
+                <div class="pet-card-footer">
+                    <a href="https://bowwowinsurance.com.au/dogs/dog-breeds/alaskan-husky/" class="btn btn-accent" style="width: 100%;">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Australian Shepherd -->
+            <div class="pet-card">
+                <div class="pet-card-header">
+                    <div class="pet-img-container">
+                        <img class="pet-img" src="https://www.rover.com/blog/wp-content/uploads/miniature-australian-shepherd.jpg" alt="Australian Shepherd">
+                    </div>
+                </div>
+                <div class="pet-card-body">
+                    <h3 class="pet-name">Australian Shepherd</h3>
+                    <p class="pet-desc">Medium size dogs with a huge amount of energy and drive. Very intelligent dogs who love having things to do. They are loyal and affectionate to their families.</p>
+                </div>
+                <div class="pet-card-footer">
+                    <a href="https://bowwowinsurance.com.au/dogs/dog-breeds/australian-shepherd/" class="btn btn-accent" style="width: 100%;">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Bearded Collie -->
+            <div class="pet-card">
+                <div class="pet-card-header">
+                    <div class="pet-img-container">
+                        <img class="pet-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt0n1xo_5Kxj3B3vydjSldIKLNdz2sDLSRVg&s" alt="Bearded Collie">
+                    </div>
+                </div>
+                <div class="pet-card-body">
+                    <h3 class="pet-name">Bearded Collie</h3>
+                    <p class="pet-desc">Medium-to-large sized herding dogs with a long, shaggy double coat. Alert and energetic, "Beardies" enjoy outdoor activities and are always friendly and comical.</p>
+                </div>
+                <div class="pet-card-footer">
+                    <a href="https://bowwowinsurance.com.au/dogs/dog-breeds/bearded-collie/" class="btn btn-accent" style="width: 100%;">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Cocker Spaniel -->
+            <div class="pet-card">
+                <div class="pet-card-header">
+                    <div class="pet-img-container">
+                        <img class="pet-img" src="https://www.jadpo.co.uk/cdn-cgi/image/fit=cover,format=auto,width=1278,height=840/https://images.ctfassets.net/4cuokmrwdiqv/4noC1obraWMKnREtxgUNTK/848f37787dcaa678d7059289ce1d0787/cocker-spaniel-breed-page-large-image-1.jpg" alt="Cocker Spaniel">
+                    </div>
+                </div>
+                <div class="pet-card-body">
+                    <h3 class="pet-name">Cocker Spaniel</h3>
+                    <p class="pet-desc">Affectionate, loyal and energetic medium-sized dogs with distinctively large ears. They are full of love and life, very eager to please and devoted to their family.</p>
+                </div>
+                <div class="pet-card-footer">
+                    <a href="https://bowwowinsurance.com.au/dogs/dog-breeds/cocker-spaniel/" class="btn btn-accent" style="width: 100%;">Learn More</a>
+                </div>
+            </div>
         </div>
-        <a href="https://bowwowinsurance.com.au/dogs/dog-breeds/affenpinscher/" class="adopt-btn">About Me</a>
-    </div>
-     
-     <div class="pet-card">
-        <img class="pet-img" src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Afghan_dog_-_cropped.jpg" alt="Cute Dog">
-        <div class="pet-name">Afghan Hound</div>
-        <div class="pet-desc">
-           Afghan Hounds are impressively beautiful, affectionate family dogs. Speedy and with an excellent sense of sight, they have a keen instinct to chase small animals. Large sized, eye-catching dogs with a thick, silky, flowing coat, Afghans bear themselves with confidence, dignity and aloofness towards strangers, but are friendly, good natured and laid back at home.
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h3 style="color: white; margin-bottom: 1rem;">Pet Paradise</h3>
+            <p>&copy; 2024 Pet Paradise. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
         </div>
-        <a href="https://bowwowinsurance.com.au/dogs/dog-breeds/afghan-hound/" class="adopt-btn">About Me</a>
-    </div>
-     
-    <div class="pet-card">
-        <img class="pet-img" src="https://breed-assets.wisdompanel.com/dog/alaskan-husky/Alaskan_Husky1.jpg" alt="Cute Dog">
-        <div class="pet-name">Alaskan Husky</div>
-        <div class="pet-desc">
-           he Alaskan Husky makes a loyal companion with his affectionate, friendly and calm nature. Playful and high-energy, he is a great companion for an active, outdoorsy family with older children who can help fulfil his immense needs for exercise and his sense of adventure (designed for pulling heavy sleds, he is very strong, so smaller kids should be kept off the end of the leash).
-        </div>
-        <a href="https://bowwowinsurance.com.au/dogs/dog-breeds/alaskan-husky/s" class="adopt-btn">About Me</a>
-    </div>
-   
-    <div class="pet-card">
-        <img class="pet-img" src="https://www.rover.com/blog/wp-content/uploads/miniature-australian-shepherd.jpg" alt="Cute Dog">
-        <div class="pet-name">Australian Shepherd</div>
-        <div class="pet-desc">
-           Australian Shepherds are medium size dogs with a huge amount of energy and drive. They are very intelligent dogs who love having things to do and will become bored if they don’t get sufficient stimulation and activity. Suited to active families, they are very loyal and affectionate to their people but tend to be reserved initially with strangers who are not part of their family.
-        </div>
-        <a href="https://bowwowinsurance.com.au/dogs/dog-breeds/australian-shepherd/" class="adopt-btn">About Me</a>      
-    </div>
-     
-    <div class="pet-card">
-        <img class="pet-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt0n1xo_5Kxj3B3vydjSldIKLNdz2sDLSRVg&s" alt="Cute Dog">
-        <div class="pet-name">Bearded Collie</div>
-        <div class="pet-desc">
-           Bearded Collies are medium-to-large sized herding dogs with a long, shaggy double coat that requires regular grooming. Alert and energetic, “Beardies” enjoy outdoor activities in all types of weather and thrive in active homes. Bred to be independent decision-makers, they can be wilful and become bored easily, but are always friendly, comical, affectionate, and entertaining.
-        </div>
-        <a href="https://bowwowinsurance.com.au/dogs/dog-breeds/bearded-collie/" class="adopt-btn">About Me</a>
-    </div>
-      
-    <div class="pet-card">
-        <img class="pet-img" src="https://www.jadpo.co.uk/cdn-cgi/image/fit=cover,format=auto,width=1278,height=840/https://images.ctfassets.net/4cuokmrwdiqv/4noC1obraWMKnREtxgUNTK/848f37787dcaa678d7059289ce1d0787/cocker-spaniel-breed-page-large-image-1.jpg" alt="Cute Dog">
-        <div class="pet-name">Cocker Spaniel</div>
-        <div class="pet-desc">
-           Cocker Spaniels are affectionate, loyal and energetic medium-sized dogs with distinctively large ears. They are generally full of love and life, very eager to please and devoted to their owner and family. They thrive on companionship and need to be included in family activities. Great with children, the elderly and other pets, they make fantastic family dogs.
-        </div>
-        <a href="https://bowwowinsurance.com.au/dogs/dog-breeds/cocker-spaniel/" class="adopt-btn">About Me</a>
-    </div>
-        
-        <footer>
-            <p>&copy; 2023 Pet Paradise. All rights reserved.</p>
-            <p>Follow us on <a href="#" style="color: white;">Instagram</a>, <a href="#" style="color: white;">Facebook</a>, and <a href="#" style="color: white;">Twitter</a>.</p>
-        </footer>
-        
-    </div>
+    </footer>
+
+    <script>
+        // Simple Intersection Observer to animate cards as they appear
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, index * 100); // Staggered delay
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.pet-card').forEach(card => {
+            observer.observe(card);
+        });
+    </script>
 </body>
 </html>
